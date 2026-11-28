@@ -1,0 +1,19 @@
+.section {
+  padding-block: clamp(3rem, 6vw, 5rem);
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 32px;
+  border: 0;
+}
+.title {
+  color: var(--ink);
+}
+.legacyAnchor {
+  position: absolute;
+}
+@media (max-width: 640px) {
+  .section {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

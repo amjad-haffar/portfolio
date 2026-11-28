@@ -1,0 +1,124 @@
+.lately-note {
+  padding-block: 2.5rem;
+  border-top: 1px solid #d9cde4;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: 1.25rem 3rem;
+  align-items: baseline;
+}
+.lately-heading {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
+  align-self: center;
+  text-align: center;
+  margin: 0;
+}
+.lately-heading::after {
+  display: block;
+  font-size: 120px;
+  font-weight: 800;
+  opacity: 0.08;
+  line-height: 1;
+  white-space: nowrap;
+  margin-top: 12px;
+  pointer-events: none;
+}
+.lately-building::after {
+  content: '</>';
+}
+.lately-curious::after {
+  content: '?';
+}
+.lately-repeat::after {
+  content: '♫';
+}
+.lately-figuring-out::after {
+  content: '...';
+}
+.lately-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(100, 40, 140, 0.05);
+  padding: 28px;
+  border-radius: 24px;
+  min-width: 0;
+}
+.lately-text {
+  margin: 0;
+  color: var(--muted);
+  font-family: 'Kalam', cursive;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.lately-figure,
+.lately-links {
+  grid-column: 2;
+}
+.lately-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+.lately-caption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+  padding: 13px 3px 3px;
+  font-size: 0.9rem;
+}
+.lately-links {
+  padding-left: 1.2rem;
+  margin: 0;
+}
+.lately-links a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+@media (max-width: 640px) {
+  .lately-note {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .lately-figure,
+  .lately-links {
+    grid-column: 1;
+  }
+}
+/* page style */
+
+.lately-page {
+  background: var(--color-soft-surface);
+  padding-block: clamp(3rem, 8vw, 6rem);
+  min-height: 80vh;
+}
+.lately-intro {
+  max-width: 42rem;
+  margin-bottom: 4rem;
+}
+.lately-title {
+  max-width: none;
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.05em;
+}
+.lately-updated {
+  color: var(--muted);
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+.lately-description {
+  margin-top: 24px;
+  max-width: 46ch;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+@media (max-width: 640px) {
+  .lately-intro {
+    margin-bottom: 2.5rem;
+  }
+}

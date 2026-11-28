@@ -1,0 +1,23 @@
+.player {
+  grid-column: 2;
+  justify-self: center;
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  border: none;
+  border-radius: 12px;
+  margin-top: 16px;
+  align-self: center;
+}
+.spotify {
+  height: 152px;
+}
+.youtube {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  text-align: center;
+}
+.gift {
+  grid-column: auto;
+  margin: 0;
+}
