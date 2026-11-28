@@ -20,12 +20,12 @@ export const lately = {
     { id: 'curious', title: 'Currently curious about', text: `
       Lately, I've been curious about the future of AI and what life might look like 
       when technology reaches a point where almost everything becomes effortless. 
-      As much as I love technology, I wonder if life would still be as enjoyable?
+      As much as I love technology, I wonder if life would still be as enjoyable
       `},
       {
   id: 'repeat',
   title: 'Cant stop listenting to',
-  text: 'convincing my self if I listen to this song everyday, I might get lucky? 😎',
+  text: 'If I listen to this song every day, will I eventually get lucky? 😎',
   music: {
     provider: 'youtube',
     id: '5NV6Rdv1a3I',

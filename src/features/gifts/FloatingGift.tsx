@@ -122,9 +122,12 @@ export function FloatingGift() {
             activeGift && <GiftContent gift={activeGift} />
           )}
           <div className={'gift-actions'}>
-            <span role="status">
-              {unwrapping ? 'Unwrapping a little surprise…' : giftMessage(opened.length, remaining)}
+            <span className="gift-comment" role="status">
+              {unwrapping
+                ? 'Unwrapping a little surprise…'
+                : giftMessage(opened.length, remaining)}
             </span>
+            
             {remaining > 0 && (
               <button
                 type="button"
@@ -132,7 +135,7 @@ export function FloatingGift() {
                 disabled={unwrapping}
                 onClick={unwrap}
               >
-                One more gift
+                One More Gift
               </button>
             )}
 

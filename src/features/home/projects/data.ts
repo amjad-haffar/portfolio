@@ -26,12 +26,12 @@ export const projects: Project[] = [
     stack: ['Adaptability','Refactoring', 'Problem Solving','Flutter'],
     screenshots: [
       'images/FG1.jpeg',
-      'images/FG2.jpeg',
-      'images/FG3.jpeg',
+      'images/FG2.jpg',
+      'images/FG3.jpg',
       'images/FG4.jpeg',
       'images/FG7.jpeg',
-      'images/FG6.jpeg',
-      'images/FG5.jpeg',
+      'images/FG6.jpg',
+      // 'images/FG5.jpeg',
     ],
     sections: [
       {

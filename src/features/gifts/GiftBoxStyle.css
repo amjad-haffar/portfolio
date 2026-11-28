@@ -216,3 +216,33 @@
   }
 }
 
+.gift-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.gift-comment {
+  position: relative;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.1);
+  font-size: 0.85rem;
+  font-style: italic;
+  text-align: center;
+}
+
+.gift-comment:empty {
+  display: none;
+}
+
+.gift-comment:not(:empty)::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: rgba(128, 128, 128, 0.1);
+}
