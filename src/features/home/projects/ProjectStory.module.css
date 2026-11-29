@@ -52,3 +52,13 @@
     gap: 2rem;
   }
 }
+.sectionList {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.sectionList li {
+  margin: 0;
+  padding: 0;
+}

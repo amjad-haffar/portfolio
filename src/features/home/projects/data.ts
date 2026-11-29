@@ -6,12 +6,13 @@ export type Project = {
   screenshots: string[];
   stack: string[];
   category?:string,
+  videoDemo?:string;
   url?: string;
   sourceCode?: string;
   screenshotLayout?: 'mobile' | 'desktop';
   sections: {
     title: string;
-    text: string;
+    text: string | string[];
   }[];
 };
 
@@ -152,6 +153,50 @@ export const otherProjects: Project[] = [
         From comparing different explanation methods to exploring counterfactuals and 3D medical images, 
         there was always another idea worth experimenting with. 
         The project became as much about exploration as it was about building the application itself.`,    },
+  ],
+},
+{
+  id: 'waste-sorting-robot',
+  name: 'Waste Sorting Robot - 2026',
+  category: 'academic',
+  screenshotLayout: 'desktop',
+  videoDemo: '/video/sortrobotvideo.mp4',
+  tagline: 'Detecting waste is one thing. Teaching a robot what to do with it is another.',
+  screenshots: [],
+  stack: [
+    'Python',
+    'Computer Vision',
+    'YOLOv5',
+    'OpenCV',
+    'Webots',
+    'Robotics',
+    'Model Fine-tuning',
+  ],
+  sourceCode: 'https://github.com/amjad-haffar/SortRobot',
+  sections: [
+    {
+    title: 'The Problem',
+    text: 'How can a robot independently recognise, make decisions, collect and sort recyclable waste?',
+  },
+  {
+    title: 'Built',
+    text: 'An autonomous waste-sorting robot using a simulated KUKA youBot in Webots, combining computer vision, robotic arm control, navigation and automated decision-making.',
+  },
+  {
+    title: 'The Challenge',
+    text: `Surprisingly, one of the hardest parts of this project was collecting the training data.
+    Rather than manually labelling images, I developed an automated dataset generation system within Webots.
+    This involved randomising object positions, transforming 3D world coordinates into camera coordinates,
+    It turned into a much more mathematical challenge than I initially expected.`,
+  },
+  {
+    title: 'Learned',
+    text: [
+      'Coordinating interconnected tasks in real time.',
+      'Making decisions based on previous actions and changing conditions.',
+      'Managing interruptions and transitions between behaviours.',
+      'Combining computer vision with autonomous robotic control.',
+    ],},
   ],
 },
 {

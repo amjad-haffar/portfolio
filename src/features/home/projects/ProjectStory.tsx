@@ -20,6 +20,7 @@ export function ProjectStory({ project }: { project: Project }) {
         <ProjectGallery
           name={project.name}
           screenshots={project.screenshots}
+          videoDemo={project.videoDemo}
           layout={project.screenshotLayout}
         />
 
@@ -27,7 +28,15 @@ export function ProjectStory({ project }: { project: Project }) {
           {project.sections.map((section) => (
             <section className={styles.section} key={section.title}>
               <h4>{section.title}</h4>
-              <p>{section.text}</p>
+              {Array.isArray(section.text) ? (
+                <ul className={styles.sectionList}>
+                  {section.text.map((item, index) => (
+                    <li key={index}>{item}</li>
+                  ))}
+                </ul>
+              ) : (
+                <p>{section.text}</p>
+              )}
             </section>
           ))}
           {project.url && (
