@@ -1,0 +1,265 @@
+/* Project Section */
+.projectPage {
+  background: var(--color-background-soft);
+}
+.projects {
+  background:var(--color-background-soft);
+  padding-block: clamp(3rem, 7vw, 6rem);
+  border: 0;
+}
+
+.academicHeading {
+  margin-top: 3rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--line);
+}
+
+/* Project Story */
+
+.story {
+  padding: 2rem 0;
+}
+
+.story + .story {
+  margin-top: 2rem;
+  padding-top: 3.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.header h3 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.tagline {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--color-accent);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+.details a {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.section h4 {
+  margin: 0 0 0.1rem;
+  font-size: 1.2rem;
+  color: var(--color-accent);
+  font-family: inherit;
+  opacity: 0.95;
+}
+
+.section p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.stack {
+  margin-top: 2rem;
+}
+
+.story.desktop .content {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 908px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.sectionList {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.sectionList li {
+  margin: 0;
+  padding: 0;
+}
+
+/* Project Gallery */
+
+.gallery {
+  min-width: 0;
+  max-width: 100%;
+  padding: 1.25rem;
+  border: 0;
+  border-radius: 1rem;
+  text-align: center;
+  background: var( --color-background-soft);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: 520px;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 0.75rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.controls button {
+  padding: 0.5rem 0.85rem;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: rgba(128, 128, 128, 0.12);
+}
+
+@media (max-width: 908px) {
+  .image {
+    height: 360px;
+  }
+}
+
+.gallery.desktop .image {
+  max-width: none;
+  height: 500px;
+  max-height: none;
+}
+
+@media (max-width: 640px) {
+  .gallery.desktop .image {
+    height: auto;
+    max-height: 360px;
+  }
+}
+
+.video {
+  display: block;
+  width: 100%;  
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+/* Project Collection */
+
+.category {
+  margin-top: 2.5rem;
+}
+
+.category > h2 {
+  margin-bottom: 1.5rem;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Project Preview Card */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  color: inherit;
+  text-decoration: none;
+  background: var(--color-white);
+  border: 1px solid #51236d25;
+  box-shadow: 0 4px 12px #2a0c390d;
+}
+
+.cardPreview {
+  height: 240px;
+  padding: 1rem;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: var(--color-dark-muted);
+}
+
+.cardPreview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cardInfo {
+  padding: 1rem;
+}
+
+.cardInfo h3 {
+  margin: 0;
+}
+
+.cardCategories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.cardCategory {
+  display: inline-block;
+  padding: 0.3rem 0.65rem;
+  margin-top: 0.3rem;
+  border-radius: 0.5rem;
+  background: var(--color-accent);
+  color: var( --color-background-soft);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 640px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top:0.8rem ;
+  padding: 0.6rem 1rem;
+  border: 3px solid var(--color-accent);
+  border-radius: 8px;
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.backLink:hover {
+  background: var(--color-accent);
+  color: var(--color-background-soft);
+}

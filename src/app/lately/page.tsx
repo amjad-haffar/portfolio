@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Container } from '../../components/layout/Container';
 import { LatelySection } from '../../features/lately/LatelySection';
-import { lately } from '../../features/lately/data';
+import { lately } from '../../data/Lately';
 import '../../features/lately/LatelyStyle.css';
 
 export const metadata: Metadata = {

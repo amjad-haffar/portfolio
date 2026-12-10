@@ -1,4 +1,4 @@
-import type { Gift } from './data';
+import type { Gift } from './gifts';
 
 export function selectGift(collection: readonly Gift[], openedIds: readonly string[]) {
   return collection.find((gift) => !openedIds.includes(gift.id));

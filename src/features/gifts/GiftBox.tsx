@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react';
 import { getGiftTheme } from './theme';
-
+import styles from './GiftBoxStyle.module.css'
 export function GiftBox({
   unwrapping = false,
   className = '',
@@ -13,7 +13,7 @@ export function GiftBox({
 
   return (
     <svg
-      className={`box ${unwrapping ? 'unwrapping' : ''} ${className}`}
+      className={`${styles.box} ${unwrapping ? 'unwrapping' : ''} ${className}`}
       style={style}
       data-season={theme.season}
       viewBox="0 0 80 80"

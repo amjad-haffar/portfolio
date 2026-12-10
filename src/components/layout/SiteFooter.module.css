@@ -1,9 +1,21 @@
 .footer {
+  background: var(--accent);
+  color: var(--color-background-soft);
+  box-shadow: 0 -4px 12px #2a0c3926;
+}
+.footer a {
+  color: var(--color-background-soft);
+}
+
+.footer a:hover {
+  color: var(--color-white);
+}
+
+.inner {
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 10px;
   padding-block: 26px;
-  color: var(--muted);
   font-size: 0.84rem;
 }

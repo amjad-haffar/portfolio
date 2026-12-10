@@ -1,6 +1,5 @@
 .floating-gift {
   --ink: var(--color-ink);
-  --muted: var(--color-muted);
   --accent: var(--color-accent);
   position: fixed;
   left: max(1rem, env(safe-area-inset-left));

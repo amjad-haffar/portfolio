@@ -1,4 +1,4 @@
-import type { MusicRecommendation } from '../../components/ui/MusicPlayer.types';
+import type { MusicRecommendation } from '../components/ui/MusicPlayer.types';
 type LatelySection = {
   id: string;
   title: string;

@@ -1,5 +1,5 @@
 import { MusicPlayer } from '../../components/ui/MusicPlayer';
-import type { LatelySection as LatelySectionData } from './data';
+import type { LatelySection as LatelySectionData } from '../../data/Lately';
 
 export function LatelySection({ section }: { section: LatelySectionData }) {
   return (

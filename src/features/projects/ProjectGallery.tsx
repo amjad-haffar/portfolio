@@ -1,8 +1,8 @@
 
 'use client';
 
-import styles from './ProjectGallery.module.css';
 import { useState } from 'react';
+import styles from './Projects.module.css';
 
 export function ProjectGallery({
   name,
@@ -30,9 +30,9 @@ export function ProjectGallery({
   }
 
   if (videoDemo) {
-    console.log("a7a");
     return (
       <div className={`${styles.gallery} ${layout === 'desktop' ? styles.desktop : ''}`}>
+        
         <video
           className={styles.video}
           src={videoDemo}

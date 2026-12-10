@@ -1,5 +1,5 @@
 export const profile = {
-  name: 'Amjad Alhaffar',
+  name: '♫ Amjad Alhaffar  ',
   initials: 'AA',
   role: 'Software Engineer',
   headline: 'Making Art, from Guitar Strings to Lines of Code.',
@@ -9,7 +9,7 @@ export const profile = {
     './me4.jpeg',
     './me5.jpeg',
     './me3.jpeg',
-    './me2.jpeg',
+    // './me2.jpeg',
     './me.jpeg',
     
   ],

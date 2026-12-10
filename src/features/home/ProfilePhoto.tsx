@@ -3,7 +3,7 @@
 import styles from './ProfilePhoto.module.css';
 
 import { useState, useEffect } from 'react';
-import { profile } from '../../content/profile';
+import { profile } from '../../data/profile';
 
 export function ProfilePhoto() {
   const [unavailable, setUnavailable] = useState(false);
@@ -43,7 +43,8 @@ export function ProfilePhoto() {
 
       <figcaption className={styles.caption}>
         <strong>{profile.name}</strong>
-        <span>{profile.location}</span>
+        <p className={styles.eyebrow}>{profile.role}</p>
+        {/* <span>{profile.location}</span> */}
       </figcaption>
     </figure>
   );

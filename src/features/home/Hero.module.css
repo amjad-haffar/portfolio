@@ -14,7 +14,7 @@
   font-weight: 750;
   letter-spacing: 0.12em;
   font-size: 0.77rem;
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
   margin-bottom: 18px;
 }
 .title {
@@ -23,7 +23,7 @@
 .intro {
   margin-top: 24px;
   max-width: 46ch;
-  color: var(--muted);
+  color: var(--accent);
   font-size: 1.08rem;
 }
 .actions {
@@ -40,29 +40,36 @@
   border-radius: 9px;
   font-size: 0.9rem;
   font-weight: 650;
+  transition: background 200ms ease, color 200ms ease;
 }
+
 .button:focus-visible {
-  outline-color: #f1ddff;
+  outline-color: var(--color-white);
 }
+
 .primary {
-  background: #e5cfee;
-  border: 1px solid #e5cfee;
-  color: #4b076a;
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-background-soft);
+  color: var(--color-accent);
 }
+
 .primary:hover {
-  background: #efdef5;
-  border-color: #efdef5;
-  color: white;
+  background: var(--color-white);
+  border-color: var(--color-white);
+  color: var(--color-accent);
 }
+
 .secondary {
   background: transparent;
-  border: 1px solid #b887cf;
-  color: var(--ink);
+  border: 1px solid var(--color-background-soft);
+  color: var(--color-background-soft);
 }
+
 .secondary:hover {
-  background: #77299a;
-  color: var(--accent);
+  background: var(--color-background-soft);
+  color: var(--color-accent);
 }
+
 @media (max-width: 640px) {
   .hero {
     padding-block: 50px;

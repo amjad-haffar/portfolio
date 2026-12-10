@@ -9,7 +9,7 @@
   color: var(--ink);
 }
 .intro {
-  color: var(--muted);
+  color: var(--accent);
   margin-top: 8px;
 }
 .links {
@@ -22,7 +22,7 @@
   font-weight: 650;
   overflow-wrap: anywhere;
   text-decoration: underline;
-  text-decoration-color: #b887cf;
+  /* text-decoration-color: #b887cf; */
   text-underline-offset: 0.25em;
 }
 .links a:hover {
@@ -30,5 +30,5 @@
   text-decoration-color: currentColor;
 }
 .links a:focus-visible {
-  outline-color: #f1ddff;
+  outline-color: var(--ink);
 }

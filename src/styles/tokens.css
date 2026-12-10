@@ -2,16 +2,15 @@
   --color-ink: #2a0c39;
   --color-muted: #51236d;
   --color-accent: #600a88;
-  --color-heading: #4b076a;
   --color-line: #dedfeb;
-  --color-background: #f8f8fc;
-  --color-soft-surface: #f4f0fa;
-  --color-dark-ink: #eadcf2;
+  --color-background-soft: #eadcf2;
+  --color-white: #f4f0fa;
   --color-dark-muted: #d9c3e5;
   --color-dark-accent: #ead3f5;
   --color-dark-line: #9651b5;
   --ink: var(--color-ink);
-  --muted: var(--color-muted);
+  --muted: var(--color-accent);
   --accent: var(--color-accent);
+  --text: var(--color-background-soft);
   --line: var(--color-line);
 }

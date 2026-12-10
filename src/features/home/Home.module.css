@@ -2,10 +2,10 @@
 .skills,
 .education,
 .contact {
-  --ink: var(--color-dark-ink);
+  --ink: var(--color-background-soft);
   --muted: var(--color-dark-muted);
   --accent: var(--color-dark-accent);
-  --line: var(--color-dark-line);
+  /* --line: var(--color-dark-line); */
   background: var(--color-accent);
   color: var(--ink);
 }

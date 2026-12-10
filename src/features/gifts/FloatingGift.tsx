@@ -1,10 +1,11 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { gifts } from './data';
+import { gifts } from '../../data/gifts';
 import { GiftBox } from './GiftBox';
 import { GiftContent } from './GiftContent';
-import { giftMessage, selectGift } from './selection';
+import { giftMessage, selectGift } from '../../data/selection';
+import styles from './GiftBoxStyle.module.css'
 
 export function FloatingGift() {
   const [progress, setProgress] = useState<{ openedIds: string[] }>({ openedIds: [] });
@@ -75,7 +76,7 @@ export function FloatingGift() {
 
   return (
     <aside
-      className={'floating-gift'}
+      className={styles['floating-gift']}
       aria-label="A little gift"
       onKeyDown={(event) => {
         if (event.key === 'Escape' && expanded) {
@@ -85,7 +86,7 @@ export function FloatingGift() {
       }}
     >
       {!introDismissed && !expanded && (
-        <div className={'gift-intro'}>
+        <div className={styles['gift-intro']}>
           <p>Psst... I have something for you.👀</p>
           <button type="button" onClick={dismissIntro} aria-label="Dismiss gift introduction">
             ×
@@ -93,8 +94,8 @@ export function FloatingGift() {
         </div>
       )}
       {expanded && (
-        <section className={'gift-panel'} id="gift-panel" aria-labelledby="gift-heading">
-          <header className={'gift-panel-header'}>
+        <section className={styles['gift-panel']} id="gift-panel" aria-labelledby="gift-heading">
+          <header className={styles['gift-panel-header']}>
             <button type="button" onClick={minimise} aria-label="Minimise gifts">
               −
             </button>
@@ -103,7 +104,7 @@ export function FloatingGift() {
             {collectionOpen ? 'Your little collection' : (activeGift?.title ?? 'All unwrapped')}
           </h2>
           {collectionOpen ? (
-            <ul className={'gift-collection'}>
+            <ul className={styles['gift-collection']}>
               {opened.map((gift) => (
                 <li key={gift.id}>
                   <button
@@ -121,8 +122,8 @@ export function FloatingGift() {
           ) : (
             activeGift && <GiftContent gift={activeGift} />
           )}
-          <div className={'gift-actions'}>
-            <span className="gift-comment" role="status">
+          <div className={styles['gift-actions']}>
+            <span className={styles["gift-comment"]} role="status">
               {unwrapping
                 ? 'Unwrapping a little surprise…'
                 : giftMessage(opened.length, remaining)}
@@ -131,7 +132,7 @@ export function FloatingGift() {
             {remaining > 0 && (
               <button
                 type="button"
-                className={'gift-more'}
+                className={styles['gift-more']}
                 disabled={unwrapping}
                 onClick={unwrap}
               >
@@ -148,7 +149,7 @@ export function FloatingGift() {
         </section>
       )}
       <button
-        className={'gift-trigger'}
+        className={styles['gift-trigger']}
         type="button"
         ref={trigger}
         onClick={toggle}
@@ -159,7 +160,7 @@ export function FloatingGift() {
         aria-expanded={expanded}
         aria-controls={expanded ? 'gift-panel' : undefined}
       >
-        <GiftBox unwrapping={unwrapping} className={'box'} />
+        <GiftBox unwrapping={unwrapping} className={styles['box']} />
       </button>
     </aside>
   );

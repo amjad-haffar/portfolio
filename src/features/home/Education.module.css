@@ -22,7 +22,7 @@
   gap: 4px 16px;
 }
 .date {
-  color: var(--muted);
+  color: var(--accent);
   font-size: 0.85rem;
 }
 .organization {

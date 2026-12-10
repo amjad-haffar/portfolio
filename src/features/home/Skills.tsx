@@ -1,5 +1,5 @@
 import styles from './Skills.module.css';
-import { profile } from '../../content/profile';
+import { profile } from '../../data/profile';
 import { Tags } from '../../components/ui/Tags';
 
 export function Skills() {

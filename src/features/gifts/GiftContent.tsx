@@ -1,10 +1,10 @@
-import './GiftBoxStyle.css';
 import { MusicPlayer } from '../../components/ui/MusicPlayer';
-import type { Gift } from './data';
+import type { Gift } from '../../data/gifts';
+import styles from './GiftBoxStyle.module.css'
 
 export function GiftContent({ gift }: { gift: Gift }) {
   return (
-    <div className="gift-content">
+    <div className={styles["gift-content"]}>
       <p>{gift.text}</p>
 
       {gift.image && (

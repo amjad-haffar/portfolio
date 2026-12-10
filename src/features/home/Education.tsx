@@ -1,5 +1,5 @@
 import styles from './Education.module.css';
-import { credentials } from '../../content/education';
+import { credentials } from '../../data/education';
 
 export function Education() {
   return (

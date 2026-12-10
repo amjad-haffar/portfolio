@@ -46,7 +46,7 @@
 }
 .lately-text {
   margin: 0;
-  color: var(--muted);
+  color: var(--accent);
   font-family: 'Kalam', cursive;
   font-size: 18px;
   line-height: 1.8;
@@ -91,7 +91,7 @@
 /* page style */
 
 .lately-page {
-  background: var(--color-soft-surface);
+  background: var( --color-background-soft);
   padding-block: clamp(3rem, 8vw, 6rem);
   min-height: 80vh;
 }
@@ -107,14 +107,14 @@
   letter-spacing: -0.05em;
 }
 .lately-updated {
-  color: var(--muted);
+  color: var(--accent);
   margin-top: 1rem;
   font-size: 0.9rem;
 }
 .lately-description {
   margin-top: 24px;
   max-width: 46ch;
-  color: var(--muted);
+  color: var(--accent);
   font-size: 1.08rem;
 }
 @media (max-width: 640px) {

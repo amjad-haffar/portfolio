@@ -5,7 +5,7 @@ export type Project = {
   tagline: string;
   screenshots: string[];
   stack: string[];
-  category?:string,
+  category?:string[];
   videoDemo?:string;
   url?: string;
   sourceCode?: string;
@@ -20,19 +20,20 @@ export const projects: Project[] = [
   {
     id: 'future-gym',
     name: 'Future GYM - 2024',
+    category:["Mobile App"],
     tagline:
       'A fitness app that improved my posture and my debugging skills.',
     
     url: 'https://play.google.com/store/apps/details?id=net.future_gym&hl=en',
     stack: ['Adaptability','Refactoring', 'Problem Solving','Flutter'],
     screenshots: [
-      'images/FG1.jpeg',
-      'images/FG2.jpg',
-      'images/FG3.jpg',
-      'images/FG4.jpeg',
-      'images/FG7.jpeg',
-      'images/FG6.jpg',
-      // 'images/FG5.jpeg',
+      '/images/FG1.jpeg',
+      '/images/FG2.jpg',
+      '/images/FG3.jpg',
+      '/images/FG4.jpeg',
+      '/images/FG7.jpeg',
+      '/images/FG6.jpg',
+      // '/images/FG5.jpeg',
     ],
     sections: [
       {
@@ -71,16 +72,18 @@ export const projects: Project[] = [
   {
   id: 'blue-buysale',
     name: 'Blue BuySale - 2025',
+    
+    category:["Mobile App"],
   tagline:
     'A complex marketplace app, led by a harmonised development team',
   screenshots: [
-    'images/bb1.png',
-      'images/bb2.png',
-      'images/bb3.png',
-      'images/bb4.png',
-      'images/bb5.png',
-      'images/bb7.png',
-      'images/bb6.png',],
+    '/images/bb1.png',
+      '/images/bb2.png',
+      '/images/bb3.png',
+      '/images/bb4.png',
+      '/images/bb5.png',
+      '/images/bb7.png',
+      '/images/bb6.png',],
   stack: ['Shared Ownership', 'Reusability', 'Making it our Way','Flutter'],
   url:'https://play.google.com/store/apps/details?id=com.bluebuysale.app&hl=en_GB',
   sections: [
@@ -113,16 +116,16 @@ export const projects: Project[] = [
 export const otherProjects: Project[] = [
 {
   id: 'trimind',
-    name: 'TriMind - 2026',
-  category: 'academic',
+  name: 'TriMind - 2026',
+  category:["AI", "Web"],
   screenshotLayout:'desktop',
   tagline: 'Knowing what AI predicts is not enough. We need to know why AND a clear explanation.',
   screenshots: [
-    'images/XAI1.png',
-    'images/XAI2.png',
-    'images/XAI3.png',
-    'images/XAI4.png',
-    'images/XAI5.png',
+    '/images/XAI1.png',
+    '/images/XAI2.png',
+    '/images/XAI3.png',
+    '/images/XAI4.png',
+    '/images/XAI5.png',
   ],
   stack: [
     'Explainable AI',
@@ -158,7 +161,7 @@ export const otherProjects: Project[] = [
 {
   id: 'waste-sorting-robot',
   name: 'Waste Sorting Robot - 2026',
-  category: 'academic',
+  category: ['AI' , 'Robotics'],
   screenshotLayout: 'desktop',
   videoDemo: '/video/sortrobotvideo.mp4',
   tagline: 'Detecting waste is one thing. Teaching a robot what to do with it is another.',
@@ -202,15 +205,15 @@ export const otherProjects: Project[] = [
 {
   id: 'tyria',
     name: 'Tyria - 2022',
-  category: 'academic',
+  category:["Mobile App"],
   tagline: 'Exploring destinations, one optimised route at a time.',
   screenshots: [
-    'images/TY1.png',
-    'images/TY2.png',
-    'images/TY3.png',
-    'images/TY4.png',
-    'images/TY5.png',
-    'images/TY6.png',
+    '/images/TY1.png',
+    '/images/TY2.png',
+    '/images/TY3.png',
+    '/images/TY4.png',
+    '/images/TY5.png',
+    '/images/TY6.png',
   ],
   stack: [
     'Flutter',

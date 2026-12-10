@@ -3,8 +3,8 @@
 
 :root {
   font-family: 'Inter', 'Segoe UI', sans-serif;
-  color: var(--color-ink);
-  background: var(--color-background);
+  /* color: var(--color-ink); */
+  /* background: var(--color-background-soft); */
   font-synthesis: none;
 }
 * {
@@ -14,18 +14,22 @@ body {
   margin: 0;
 }
 a {
-  color: var(--color-ink);
+  color: var(--color-accent);
   text-decoration: none;
   font-weight: bold;
+}
+
+a:hover {
+  color: var(--color-ink);
 }
 a:focus-visible,
 button:focus-visible {
   outline: 3px solid #ba5ef0;
   outline-offset: 4px;
 }
-a:hover {
-  color: var(--accent);
-}
+/* a:hover {
+  color: var(--ink);
+} */
 h1,
 h2,
 h3,
@@ -48,7 +52,7 @@ h2 {
   font-size: clamp(1.85rem, 4vw, 2.75rem);
   line-height: 1.08;
   letter-spacing: -0.052em;
-  color: var(--color-heading);
+  color: var(--color-accent);
 }
 h3 {
   font-size: 1.12rem;
@@ -58,4 +62,55 @@ h3 {
 section[id],
 article[id] {
   scroll-margin-top: 1.5rem;
+}
+
+::view-transition-old(.slide-forward) {
+  animation: slide-out-left 320ms ease-in-out both;
+}
+
+::view-transition-new(.slide-forward) {
+  animation: slide-in-right 320ms ease-in-out both;
+}
+
+::view-transition-old(.slide-backward) {
+  animation: slide-out-right 320ms ease-in-out both;
+}
+
+::view-transition-new(.slide-backward) {
+  animation: slide-in-left 320ms ease-in-out both;
+}
+
+@keyframes slide-out-left {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes slide-out-right {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+  }
+
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0s !important;
+  }
 }

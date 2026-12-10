@@ -4,7 +4,9 @@ import { FloatingGift } from '../../features/gifts/FloatingGift';
 import { SiteHeader } from './SiteHeader';
 import { SiteFooter } from './SiteFooter';
 import { RouteScroll } from './RouteScroll';
-import { VisitNotification } from '../../features/notifications/VisitNotification';
+import { VisitNotification } from '../../utils/notifications/VisitNotification';
+
+import { ViewTransition } from 'react';
 
 export function SiteLayout({ children }: { children: ReactNode }) {
   return (
@@ -16,7 +18,16 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       </a>
       <SiteHeader />
       <main id="main" tabIndex={-1}>
-        {children}
+        <ViewTransition
+          default="none"
+          update={{
+            forward: 'slide-forward',
+            backward: 'slide-backward',
+            default: 'none',
+          }}
+        >
+          <div>{children}</div>
+        </ViewTransition>
       </main>
       <SiteFooter />
       <FloatingGift />

@@ -1,4 +1,4 @@
-import type { MusicRecommendation } from '../../components/ui/MusicPlayer.types';
+import type { MusicRecommendation } from '../components/ui/MusicPlayer.types';
 
 export type Gift = {
   id: string;

@@ -1,5 +1,5 @@
 import styles from './Contact.module.css';
-import { profile } from '../../content/profile';
+import { profile } from '../../data/profile';
 
 export function Contact() {
   return (

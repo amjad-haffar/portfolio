@@ -1,8 +1,8 @@
-import styles from './ProjectStory.module.css';
 
 import { ProjectGallery } from './ProjectGallery';
-import type { Project } from './data';
-import { Tags } from '../../../components/ui/Tags';
+import type { Project } from '../../data/projects';
+import { Tags } from '../../components/ui/Tags';
+import styles from './Projects.module.css';
 
 export function ProjectStory({ project }: { project: Project }) {
   return (
