@@ -5,7 +5,7 @@ export type Project = {
   tagline: string;
   screenshots: string[];
   stack: string[];
-  category?:string[];
+  category?: string[];
   videoDemo?:string;
   url?: string;
   sourceCode?: string;

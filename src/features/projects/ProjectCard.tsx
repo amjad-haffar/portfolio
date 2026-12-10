@@ -24,7 +24,7 @@ export function ProjectCard({ project }: { project: Project }) {
         </div>
 
         <p className={styles.cardCategory}>
-          {project.category.join(' & ')}
+          {project.category?.join(' & ')}
         </p>
       </div>
     </Link>
