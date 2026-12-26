@@ -27,11 +27,9 @@ export function useVisitNotification() {
             throw new Error(`HTTP error: ${response.status}`);
           }
 
-          console.log('Notification successful');
+          sessionStorage.setItem('visit-notified', 'true');
         })
-        .catch((e) => {
-          console.error('Notification failed:', e);
-        });
+        .catch(console.error);
     }, 2000);
 
     return () => window.clearTimeout(timer);
