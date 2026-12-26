@@ -4,7 +4,7 @@ import styles from './HeroBackground.module.css';
 
 import { useEffect, useState } from 'react';
 
-const symbols = ['♪', '♫', '<♩>', '<♪>','<♫>'];
+const symbols = ['♪','<♩>', '<♪>','<♫>'];
 
 function createParticles() {
   return Array.from({ length: 40 }, (_, i) => ({

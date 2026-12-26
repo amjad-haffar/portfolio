@@ -112,8 +112,15 @@ export async function POST(req: Request) {
     default:
       return new Response(null, { status: 400 });
   }
-
+      console.log({
+      tokenExists: !!token,
+      chatIdExists: !!chatId,
+    });
+    if (!token || !chatId) {
+      return new Response(null, { status: 500 });
+    }
   try {
+
     const response = await fetch(
       `https://api.telegram.org/bot${token}/sendMessage`,
       {

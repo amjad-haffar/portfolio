@@ -19,7 +19,7 @@ export const gifts: Gift[] = [
   },
   {
     id: 'my-cat',
-    title: 'My cat Samuor 🖤.',
+    title: 'My cat Samour 🖤.',
     text: 'have you met this devil?',
     image: { src: '/images/cat.jpeg', alt: 'photo' },
   },

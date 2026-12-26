@@ -2,7 +2,10 @@ import { useEffect } from 'react';
 
 export function useVisitNotification() {
   useEffect(() => {
+    console.log('Visit notification effect triggered');
     if (process.env.NODE_ENV !== 'production') return;
+    console.log('Environment:', process.env.NODE_ENV);
+    console.log('Session:', sessionStorage.getItem('visit-notified'));
 
     if (sessionStorage.getItem('visit-notified')) return;
 
@@ -18,9 +21,17 @@ export function useVisitNotification() {
           event: 'visit',
           source: getReferralSource(),
         }),
-      }).catch(() => {
-        // Notifications should never affect the website.
-      });
+      })
+        .then((response) => {
+          if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+          }
+
+          console.log('Notification successful');
+        })
+        .catch((e) => {
+          console.error('Notification failed:', e);
+        });
     }, 2000);
 
     return () => window.clearTimeout(timer);
