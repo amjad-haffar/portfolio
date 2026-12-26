@@ -165,7 +165,9 @@ export const otherProjects: Project[] = [
   screenshotLayout: 'desktop',
   videoDemo: '/video/sortrobotvideo.mp4',
   tagline: 'Detecting waste is one thing. Teaching a robot what to do with it is another.',
-  screenshots: [],
+  screenshots: [ 
+    '/images/sort1.png',
+  ],
   stack: [
     'Python',
     'Computer Vision',

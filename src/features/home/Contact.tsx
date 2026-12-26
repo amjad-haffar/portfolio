@@ -1,22 +1,35 @@
 import styles from './Contact.module.css';
 import { profile } from '../../data/profile';
+import { FaLinkedin, FaInstagram, FaGithub } from 'react-icons/fa6';
+
+const socials = [
+  { label: 'LinkedIn', Icon: FaLinkedin },
+  { label: 'Instagram', Icon: FaInstagram },
+  { label: 'GitHub', Icon: FaGithub },
+];
 
 export function Contact() {
   return (
-    <section className={styles.contact} id="contact" tabIndex={-1} aria-labelledby="contact-title">
-      <div>
-        <h2 className={styles.title} id="contact-title">
-          Get in touch
-        </h2>
-        <p className={styles.intro}>Want to have a chat? I’d love to hear from you.</p>
-      </div>
-      <div className={styles.links}>
-        {profile.links.map(({ label, url }) => (
-          <a target="_blank" rel="noopener noreferrer" key={label} href={url}>
-            {label} <span aria-hidden="true">↗</span>
+    <nav className={styles.socials} id="contact" aria-label="Social links">
+      {socials.map(({ label, Icon }) => {
+        const link = profile.links.find(
+          (link) => link.label.toLowerCase() === label.toLowerCase()
+        );
+
+        if (!link) return null;
+
+        return (
+          <a
+            key={label}
+            href={link.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={label}
+          >
+            <Icon aria-hidden="true" />
           </a>
-        ))}
-      </div>
-    </section>
+        );
+      })}
+    </nav>
   );
 }

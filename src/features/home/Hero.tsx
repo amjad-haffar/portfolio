@@ -3,6 +3,7 @@ import { profile } from '../../data/profile';
 import { ProfilePhoto } from './ProfilePhoto';
 import Link from 'next/link';
 import HeroBackground from './HeroBackground';
+import { Contact } from './Contact';
 export function Hero() {
   return (
     <section className={styles.hero} aria-labelledby="intro-title">
@@ -20,7 +21,10 @@ export function Hero() {
           </Link>
         </div>
       </div>
-      <ProfilePhoto />
+      <div className={styles.profile}>
+        <ProfilePhoto />
+        <Contact />
+      </div>
     </section>
   );
 }

@@ -2,11 +2,7 @@ import { useEffect } from 'react';
 
 export function useVisitNotification() {
   useEffect(() => {
-    console.log('Visit notification effect triggered');
     if (process.env.NODE_ENV !== 'production') return;
-    console.log('Environment:', process.env.NODE_ENV);
-    console.log('Session:', sessionStorage.getItem('visit-notified'));
-
     if (sessionStorage.getItem('visit-notified')) return;
 
     const timer = window.setTimeout(() => {

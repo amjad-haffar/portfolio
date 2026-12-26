@@ -23,7 +23,6 @@ export default function HomePage() {
           <Hero />
         </Container>
       </div>
-      {/* <Projects /> */}
       <div className={styles.education}>
         <Container className={styles.separator}>
           <Education />
@@ -32,11 +31,6 @@ export default function HomePage() {
             <div className={styles.skills}>
         <Container>
           <Skills />
-        </Container>
-      </div>
-      <div className={styles.contact}>
-        <Container className={styles.separator}>
-          <Contact />
         </Container>
       </div>
     </>

@@ -52,3 +52,32 @@
     transition: none;
   }
 }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: inherit;
+  opacity: 0.75;
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+
+.socials a:hover {
+  opacity: 1;
+  transform: translateY(-3px);
+}
+
+.socials a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+  border-radius: 4px;
+}
